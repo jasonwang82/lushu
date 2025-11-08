@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>京都古都探秘之旅</title>
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+            text-align: center;
+        }
+
+        h2 {
+            color: #764ba2;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        h4 {
+            color: #764ba2;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        .info-box {
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #667eea;
+        }
+
+        .info-box p {
+            margin: 5px 0;
+        }
+
+        .day-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .day-card:hover {
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+            transition: box-shadow 0.3s;
+        }
+
+        .date {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .section {
+            margin: 15px 0;
+        }
+
+        .item {
+            background: #f8f9ff;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 10px 0;
+        }
+
+        .activity {
+            background: #f8f9ff;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 10px 0;
+            border-left: 3px solid #667eea;
+        }
+
+        .time {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .activity-title {
+            font-weight: bold;
+            font-size: 1.2em;
+            margin: 5px 0;
+        }
+
+        .location {
+            color: #764ba2;
+            font-weight: 500;
+        }
+
+        .address {
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        .meta {
+            color: #666;
+            font-size: 0.9em;
+            margin-top: 5px;
+        }
+
+        .note {
+            background: #fff9e6;
+            padding: 10px;
+            border-radius: 4px;
+            margin-top: 10px;
+            font-size: 0.95em;
+        }
+
+        .notes {
+            background: #fff9e6;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        th {
+            background: #667eea;
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background: #f8f9ff;
+        }
+
+        tr.total {
+            background: #f0f0f0;
+            font-weight: bold;
+        }
+
+        .packing-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .packing-list li {
+            padding: 8px;
+            margin: 5px 0;
+            background: #f8f9ff;
+            border-radius: 4px;
+        }
+
+        .packing-list li:before {
+            content: "☐ ";
+            margin-right: 10px;
+            color: #667eea;
+        }
+
+        .emergency-contacts {
+            background: #ffebee;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #d32f2f;
+        }
+
+        .emergency-contacts p {
+            margin: 8px 0;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>京都古都探秘之旅</h1>
+        <div class="info-box">
+            <p><strong>目的地:</strong> 日本京都</p>
+            <p><strong>出行日期:</strong> 2024-04-01 至 2024-04-05</p>
+            <p><strong>同行人员:</strong> 张三, 李四</p>
+        </div>
+        <h2>行程概述</h2>
+        <p>这是一次深度探索京都历史文化的旅程，将游览主要的寺庙、神社和传统街区。春季樱花季，气候宜人，适合徒步游览。</p>
+        <h2>详细行程</h2>
+        <div class="day-card">
+            <h3>Day 1: 抵达京都，初探清水寺</h3>
+            <p class="date">2024-04-01</p>
+            <div class="section">
+                <h4>🚗 交通</h4>
+                <div class="item">
+                    <p><strong>飞机</strong>
+ CA927
+</p>
+                    <p>出发: 北京首都国际机场 (08:30)</p>
+                    <p>到达: 大阪关西国际机场 (12:00)</p>
+                    <p>费用: ¥3500</p>
+                    <p><em>预订: 国航官网预订，确认号：ABC123</em></p>
+                </div>
+                <div class="item">
+                    <p><strong>JR特急列车</strong>
+</p>
+                    <p>出发: 关西机场站 (13:30)</p>
+                    <p>到达: 京都站 (15:00)</p>
+                    <p>费用: ¥280</p>
+                </div>
+            </div>
+            <div class="section">
+                <h4>📍 活动安排</h4>
+                <div class="activity">
+                    <p class="time">16:00-18:00</p>
+                    <p class="activity-title">清水寺参观</p>
+                    <p class="location">📌 清水寺</p>
+                    <p class="address">京都府京都市东山区清水1-294</p>
+                    <p>世界文化遗产，京都最著名的寺庙之一。春季樱花盛开，景色绝佳。</p>
+                    <p class="meta">
+⏱️ 2小时
+ | 💰 ¥400
+</p>
+                    <p class="note">💡 建议傍晚前往，光线柔和，适合拍照</p>
+                </div>
+                <div class="activity">
+                    <p class="time">18:30-20:00</p>
+                    <p class="activity-title">二年坂、三年坂散步</p>
+                    <p class="location">📌 二年坂·三年坂</p>
+                    <p class="address">京都市东山区</p>
+                    <p>传统石板坡道，两旁有许多特色小店和餐厅</p>
+                    <p class="meta">
+⏱️ 1.5小时
+</p>
+                </div>
+                <div class="activity">
+                    <p class="time">20:00-21:30</p>
+                    <p class="activity-title">晚餐 - 怀石料理</p>
+                    <p class="location">📌 菊乃井本店</p>
+                    <p class="address">京都市东山区下河原町459</p>
+                    <p>米其林三星怀石料理餐厅</p>
+                    <p class="meta">
+ | 💰 ¥2500
+</p>
+                    <p class="note">💡 需提前预约</p>
+                </div>
+            </div>
+            <div class="section">
+                <h4>🏨 住宿</h4>
+                <div class="item">
+                    <p><strong>京都四条乌丸大和ROYNET酒店</strong></p>
+                    <p>📍 京都市下京区</p>
+                    <p class="address">京都市下京区仏光寺通室町東入釘隠町241</p>
+                    <p>房型: 标准双人间</p>
+                    <p>入住: 2024-04-01 | 退房: 2024-04-05</p>
+                    <p>费用: ¥4800</p>
+                    <p>联系: +81-75-361-8600</p>
+                    <p><em>预订: Booking.com预订，确认号：DEF456</em></p>
+                </div>
+            </div>
+            <div class="notes">💡 第一天以适应为主，不要安排太紧</div>
+        </div>
+        <div class="day-card">
+            <h3>Day 2: 金阁寺与岚山竹林</h3>
+            <p class="date">2024-04-02</p>
+            <div class="section">
+                <h4>📍 活动安排</h4>
+                <div class="activity">
+                    <p class="time">09:00-11:00</p>
+                    <p class="activity-title">金阁寺参观</p>
+                    <p class="location">📌 金阁寺（鹿苑寺）</p>
+                    <p class="address">京都市北区金阁寺町1</p>
+                    <p>京都最著名的地标建筑，金色的舍利殿倒映在镜湖池中，美轮美奂</p>
+                    <p class="meta">
+⏱️ 2小时
+ | 💰 ¥500
+</p>
+                    <p class="note">💡 上午光线最佳</p>
+                </div>
+                <div class="activity">
+                    <p class="time">11:30-12:30</p>
+                    <p class="activity-title">午餐 - 京都拉面</p>
+                    <p class="location">📌 一乘寺中谷</p>
+                    <p class="address">京都市左京区一乘寺花ノ木町5</p>
+                    <p class="meta">
+ | 💰 ¥120
+</p>
+                </div>
+                <div class="activity">
+                    <p class="time">13:30-16:30</p>
+                    <p class="activity-title">岚山地区游览</p>
+                    <p class="location">📌 岚山</p>
+                    <p class="address">京都市右京区</p>
+                    <p>游览竹林小径、天龙寺、渡月桥等景点</p>
+                    <p class="meta">
+⏱️ 3小时
+ | 💰 ¥600
+</p>
+                    <p class="note">💡 可以体验人力车游览，约3000日元/30分钟</p>
+                </div>
+                <div class="activity">
+                    <p class="time">17:00-19:00</p>
+                    <p class="activity-title">哲学之道散步</p>
+                    <p class="location">📌 哲学之道</p>
+                    <p class="address">京都市左京区</p>
+                    <p>沿着小河的樱花步道，春季樱花盛开，非常浪漫</p>
+                    <p class="meta">
+⏱️ 2小时
+</p>
+                </div>
+                <div class="activity">
+                    <p class="time">19:30-21:00</p>
+                    <p class="activity-title">晚餐 - 居酒屋</p>
+                    <p class="location">📌 居酒屋 权兵卫</p>
+                    <p class="address">京都市中京区</p>
+                    <p class="meta">
+ | 💰 ¥500
+</p>
+                </div>
+            </div>
+            <div class="notes">💡 今天行程较满，注意体力分配</div>
+        </div>
+        <div class="day-card">
+            <h3>Day 3: 伏见稻荷与祗园</h3>
+            <p class="date">2024-04-03</p>
+            <div class="section">
+                <h4>📍 活动安排</h4>
+                <div class="activity">
+                    <p class="time">08:00-11:00</p>
+                    <p class="activity-title">伏见稻荷大社</p>
+                    <p class="location">📌 伏见稻荷大社</p>
+                    <p class="address">京都市伏见区深草薮之内町68</p>
+                    <p>以千本鸟居闻名，可登山至山顶俯瞰京都全景</p>
+                    <p class="meta">
+⏱️ 3小时
+</p>
+                    <p class="note">💡 早上人少，建议早起前往。爬山需要体力，穿舒适的鞋</p>
+                </div>
+                <div class="activity">
+                    <p class="time">12:00-13:00</p>
+                    <p class="activity-title">午餐 - 鳗鱼饭</p>
+                    <p class="location">📌 祢ざめ家</p>
+                    <p class="address">伏见稻荷大社附近</p>
+                    <p>伏见稻荷附近的老字号鳗鱼饭店</p>
+                    <p class="meta">
+ | 💰 ¥200
+</p>
+                </div>
+                <div class="activity">
+                    <p class="time">14:00-16:00</p>
+                    <p class="activity-title">锦市场</p>
+                    <p class="location">📌 锦市场</p>
+                    <p class="address">京都市中京区</p>
+                    <p>京都的厨房，可以品尝各种京都特色小吃和购买手信</p>
+                    <p class="meta">
+⏱️ 2小时
+ | 💰 ¥300
+</p>
+                    <p class="note">💡 可以边走边吃，体验当地美食</p>
+                </div>
+                <div class="activity">
+                    <p class="time">17:00-19:00</p>
+                    <p class="activity-title">祗园与花见小路</p>
+                    <p class="location">📌 祗园</p>
+                    <p class="address">京都市东山区</p>
+                    <p>京都最著名的艺伎区，漫步花见小路，感受传统京都风情</p>
+                    <p class="meta">
+⏱️ 2小时
+</p>
+                    <p class="note">💡 傍晚时分可能遇见艺伎，但请尊重她们，不要追逐拍照</p>
+                </div>
+                <div class="activity">
+                    <p class="time">19:30-21:00</p>
+                    <p class="activity-title">晚餐 - 京都烤肉</p>
+                    <p class="location">📌 弘烤肉店</p>
+                    <p class="address">京都市东山区祗园町北侧</p>
+                    <p class="meta">
+ | 💰 ¥800
+</p>
+                </div>
+            </div>
+        </div>
+        <div class="day-card">
+            <h3>Day 4: 宇治抹茶之旅</h3>
+            <p class="date">2024-04-04</p>
+            <div class="section">
+                <h4>📍 活动安排</h4>
+                <div class="activity">
+                    <p class="time">09:00-10:00</p>
+                    <p class="activity-title">前往宇治</p>
+                    <p class="location">📌 宇治市</p>
+                    <p class="address">京都府宇治市</p>
+                    <p>乘坐JR或京阪电车前往宇治，约30-40分钟</p>
+                    <p class="meta">
+ | 💰 ¥50
+</p>
+                </div>
+                <div class="activity">
+                    <p class="time">10:00-12:00</p>
+                    <p class="activity-title">平等院参观</p>
+                    <p class="location">📌 平等院</p>
+                    <p class="address">宇治市宇治莲华116</p>
+                    <p>世界文化遗产，日本10元硬币上的图案原型</p>
+                    <p class="meta">
+⏱️ 2小时
+ | 💰 ¥600
+</p>
+                </div>
+                <div class="activity">
+                    <p class="time">12:30-13:30</p>
+                    <p class="activity-title">午餐 - 抹茶料理</p>
+                    <p class="location">📌 中村藤吉本店</p>
+                    <p class="address">宇治市宇治壱番十番地</p>
+                    <p>宇治最著名的抹茶老店，必尝抹茶甜品</p>
+                    <p class="meta">
+ | 💰 ¥200
+</p>
+                    <p class="note">💡 人气很高，可能需要排队</p>
+                </div>
+                <div class="activity">
+                    <p class="time">14:00-15:30</p>
+                    <p class="activity-title">宇治上神社与宇治神社</p>
+                    <p class="location">📌 宇治上神社</p>
+                    <p class="address">宇治市宇治山田59</p>
+                    <p>世界文化遗产，日本最古老的神社建筑</p>
+                    <p class="meta">
+⏱️ 1.5小时
+</p>
+                </div>
+                <div class="activity">
+                    <p class="time">16:00-17:00</p>
+                    <p class="activity-title">返回京都，自由活动</p>
+                    <p>返回京都市区，可以在四条河原町一带购物</p>
+                </div>
+                <div class="activity">
+                    <p class="time">18:00-20:00</p>
+                    <p class="activity-title">告别晚餐 - 寿司</p>
+                    <p class="location">📌 寿司岩</p>
+                    <p class="address">京都市中京区</p>
+                    <p>高级寿司店，为旅程画上完美句号</p>
+                    <p class="meta">
+ | 💰 ¥1500
+</p>
+                </div>
+            </div>
+        </div>
+        <div class="day-card">
+            <h3>Day 5: 返程</h3>
+            <p class="date">2024-04-05</p>
+            <div class="section">
+                <h4>🚗 交通</h4>
+                <div class="item">
+                    <p><strong>JR特急列车</strong>
+</p>
+                    <p>出发: 京都站 (10:00)</p>
+                    <p>到达: 关西机场站 (11:30)</p>
+                    <p>费用: ¥280</p>
+                </div>
+                <div class="item">
+                    <p><strong>飞机</strong>
+ CA928
+</p>
+                    <p>出发: 大阪关西国际机场 (14:00)</p>
+                    <p>到达: 北京首都国际机场 (16:30)</p>
+                    <p>费用: ¥3500</p>
+                    <p><em>预订: 国航官网预订，确认号：ABC124</em></p>
+                </div>
+            </div>
+            <div class="section">
+                <h4>📍 活动安排</h4>
+                <div class="activity">
+                    <p class="time">08:00-09:30</p>
+                    <p class="activity-title">酒店退房，最后采购</p>
+                    <p>在京都站附近的伊势丹百货或Porta地下街购买伴手礼</p>
+                </div>
+            </div>
+            <div class="notes">💡 预留充足时间到达机场，国际航班建议提前3小时</div>
+        </div>
+        <h2>💰 预算</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>类别</th>
+                    <th>预估费用</th>
+                    <th>实际费用</th>
+                    <th>备注</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>交通</td>
+                    <td>¥8000</td>
+                    <td>-</td>
+                    <td>含往返机票、JR Pass、市内交通</td>
+                </tr>
+                <tr>
+                    <td>住宿</td>
+                    <td>¥4800</td>
+                    <td>-</td>
+                    <td>4晚酒店</td>
+                </tr>
+                <tr>
+                    <td>餐饮</td>
+                    <td>¥6000</td>
+                    <td>-</td>
+                    <td>含正餐、小吃</td>
+                </tr>
+                <tr>
+                    <td>门票</td>
+                    <td>¥2500</td>
+                    <td>-</td>
+                    <td>各景点门票</td>
+                </tr>
+                <tr>
+                    <td>购物</td>
+                    <td>¥3000</td>
+                    <td>-</td>
+                    <td>伴手礼、纪念品</td>
+                </tr>
+                <tr>
+                    <td>其他</td>
+                    <td>¥1700</td>
+                    <td>-</td>
+                    <td>预留应急资金</td>
+                </tr>
+                <tr class="total">
+                    <td><strong>总计</strong></td>
+                    <td><strong>¥26000.0</strong></td>
+                    <td><strong>¥0.0</strong></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+        <h2>🎒 行李清单</h2>
+        <ul class="packing-list">
+            <li>护照及签证复印件</li>
+            <li>机票及酒店确认单</li>
+            <li>信用卡、现金（日元）</li>
+            <li>手机及充电器</li>
+            <li>相机及存储卡</li>
+            <li>舒适的步行鞋</li>
+            <li>轻便外套（早晚温差大）</li>
+            <li>雨伞或雨衣</li>
+            <li>常用药品</li>
+            <li>转换插头</li>
+            <li>旅行保险单</li>
+            <li>便携充电宝</li>
+            <li>防晒霜</li>
+            <li>墨镜</li>
+            <li>背包或小包</li>
+            <li>洗漱用品</li>
+        </ul>
+        <h2>🆘 紧急联系方式</h2>
+        <div class="emergency-contacts">
+            <p><strong>中国驻大阪总领事馆:</strong> +81-6-6445-9481</p>
+            <p><strong>日本急救电话:</strong> 119</p>
+            <p><strong>日本报警电话:</strong> 110</p>
+            <p><strong>酒店前台:</strong> +81-75-361-8600</p>
+            <p><strong>保险公司24小时热线:</strong> 400-xxx-xxxx</p>
+        </div>
+    </div>
+</body>
+</html>

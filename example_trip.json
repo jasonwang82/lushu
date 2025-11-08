@@ -1,0 +1,386 @@
+{
+  "title": "京都古都探秘之旅",
+  "destination": "日本京都",
+  "start_date": "2024-04-01",
+  "end_date": "2024-04-05",
+  "travelers": ["张三", "李四"],
+  "notes": "这是一次深度探索京都历史文化的旅程，将游览主要的寺庙、神社和传统街区。春季樱花季，气候宜人，适合徒步游览。",
+  "days": [
+    {
+      "date": "2024-04-01",
+      "day_number": 1,
+      "title": "抵达京都，初探清水寺",
+      "transportation": [
+        {
+          "type": "飞机",
+          "departure": {
+            "name": "北京首都国际机场",
+            "address": "北京市朝阳区"
+          },
+          "arrival": {
+            "name": "大阪关西国际机场",
+            "address": "大阪府泉佐野市"
+          },
+          "departure_time": "08:30",
+          "arrival_time": "12:00",
+          "number": "CA927",
+          "cost": 3500,
+          "booking_info": "国航官网预订，确认号：ABC123"
+        },
+        {
+          "type": "JR特急列车",
+          "departure": {
+            "name": "关西机场站"
+          },
+          "arrival": {
+            "name": "京都站"
+          },
+          "departure_time": "13:30",
+          "arrival_time": "15:00",
+          "cost": 280,
+          "notes": "使用JR Pass"
+        }
+      ],
+      "activities": [
+        {
+          "time": "16:00-18:00",
+          "title": "清水寺参观",
+          "location": {
+            "name": "清水寺",
+            "address": "京都府京都市东山区清水1-294",
+            "coordinates": {"lat": 34.9949, "lng": 135.7850}
+          },
+          "description": "世界文化遗产，京都最著名的寺庙之一。春季樱花盛开，景色绝佳。",
+          "duration": "2小时",
+          "cost": 400,
+          "notes": "建议傍晚前往，光线柔和，适合拍照"
+        },
+        {
+          "time": "18:30-20:00",
+          "title": "二年坂、三年坂散步",
+          "location": {
+            "name": "二年坂·三年坂",
+            "address": "京都市东山区"
+          },
+          "description": "传统石板坡道，两旁有许多特色小店和餐厅",
+          "duration": "1.5小时"
+        },
+        {
+          "time": "20:00-21:30",
+          "title": "晚餐 - 怀石料理",
+          "location": {
+            "name": "菊乃井本店",
+            "address": "京都市东山区下河原町459"
+          },
+          "description": "米其林三星怀石料理餐厅",
+          "cost": 2500,
+          "notes": "需提前预约"
+        }
+      ],
+      "accommodation": {
+        "name": "京都四条乌丸大和ROYNET酒店",
+        "location": {
+          "name": "京都市下京区",
+          "address": "京都市下京区仏光寺通室町東入釘隠町241"
+        },
+        "check_in": "2024-04-01",
+        "check_out": "2024-04-05",
+        "room_type": "标准双人间",
+        "cost": 4800,
+        "booking_info": "Booking.com预订，确认号：DEF456",
+        "contact": "+81-75-361-8600",
+        "notes": "含早餐，近地铁站"
+      },
+      "notes": "第一天以适应为主，不要安排太紧"
+    },
+    {
+      "date": "2024-04-02",
+      "day_number": 2,
+      "title": "金阁寺与岚山竹林",
+      "activities": [
+        {
+          "time": "09:00-11:00",
+          "title": "金阁寺参观",
+          "location": {
+            "name": "金阁寺（鹿苑寺）",
+            "address": "京都市北区金阁寺町1",
+            "coordinates": {"lat": 35.0394, "lng": 135.7292}
+          },
+          "description": "京都最著名的地标建筑，金色的舍利殿倒映在镜湖池中，美轮美奂",
+          "duration": "2小时",
+          "cost": 500,
+          "notes": "上午光线最佳"
+        },
+        {
+          "time": "11:30-12:30",
+          "title": "午餐 - 京都拉面",
+          "location": {
+            "name": "一乘寺中谷",
+            "address": "京都市左京区一乘寺花ノ木町5"
+          },
+          "cost": 120
+        },
+        {
+          "time": "13:30-16:30",
+          "title": "岚山地区游览",
+          "location": {
+            "name": "岚山",
+            "address": "京都市右京区"
+          },
+          "description": "游览竹林小径、天龙寺、渡月桥等景点",
+          "duration": "3小时",
+          "cost": 600,
+          "notes": "可以体验人力车游览，约3000日元/30分钟"
+        },
+        {
+          "time": "17:00-19:00",
+          "title": "哲学之道散步",
+          "location": {
+            "name": "哲学之道",
+            "address": "京都市左京区"
+          },
+          "description": "沿着小河的樱花步道，春季樱花盛开，非常浪漫",
+          "duration": "2小时"
+        },
+        {
+          "time": "19:30-21:00",
+          "title": "晚餐 - 居酒屋",
+          "location": {
+            "name": "居酒屋 权兵卫",
+            "address": "京都市中京区"
+          },
+          "cost": 500
+        }
+      ],
+      "notes": "今天行程较满，注意体力分配"
+    },
+    {
+      "date": "2024-04-03",
+      "day_number": 3,
+      "title": "伏见稻荷与祗园",
+      "activities": [
+        {
+          "time": "08:00-11:00",
+          "title": "伏见稻荷大社",
+          "location": {
+            "name": "伏见稻荷大社",
+            "address": "京都市伏见区深草薮之内町68",
+            "coordinates": {"lat": 34.9671, "lng": 135.7727}
+          },
+          "description": "以千本鸟居闻名，可登山至山顶俯瞰京都全景",
+          "duration": "3小时",
+          "notes": "早上人少，建议早起前往。爬山需要体力，穿舒适的鞋"
+        },
+        {
+          "time": "12:00-13:00",
+          "title": "午餐 - 鳗鱼饭",
+          "location": {
+            "name": "祢ざめ家",
+            "address": "伏见稻荷大社附近"
+          },
+          "description": "伏见稻荷附近的老字号鳗鱼饭店",
+          "cost": 200
+        },
+        {
+          "time": "14:00-16:00",
+          "title": "锦市场",
+          "location": {
+            "name": "锦市场",
+            "address": "京都市中京区"
+          },
+          "description": "京都的厨房，可以品尝各种京都特色小吃和购买手信",
+          "duration": "2小时",
+          "cost": 300,
+          "notes": "可以边走边吃，体验当地美食"
+        },
+        {
+          "time": "17:00-19:00",
+          "title": "祗园与花见小路",
+          "location": {
+            "name": "祗园",
+            "address": "京都市东山区"
+          },
+          "description": "京都最著名的艺伎区，漫步花见小路，感受传统京都风情",
+          "duration": "2小时",
+          "notes": "傍晚时分可能遇见艺伎，但请尊重她们，不要追逐拍照"
+        },
+        {
+          "time": "19:30-21:00",
+          "title": "晚餐 - 京都烤肉",
+          "location": {
+            "name": "弘烤肉店",
+            "address": "京都市东山区祗园町北侧"
+          },
+          "cost": 800
+        }
+      ]
+    },
+    {
+      "date": "2024-04-04",
+      "day_number": 4,
+      "title": "宇治抹茶之旅",
+      "activities": [
+        {
+          "time": "09:00-10:00",
+          "title": "前往宇治",
+          "location": {
+            "name": "宇治市",
+            "address": "京都府宇治市"
+          },
+          "description": "乘坐JR或京阪电车前往宇治，约30-40分钟",
+          "cost": 50
+        },
+        {
+          "time": "10:00-12:00",
+          "title": "平等院参观",
+          "location": {
+            "name": "平等院",
+            "address": "宇治市宇治莲华116",
+            "coordinates": {"lat": 34.8894, "lng": 135.8078}
+          },
+          "description": "世界文化遗产，日本10元硬币上的图案原型",
+          "duration": "2小时",
+          "cost": 600
+        },
+        {
+          "time": "12:30-13:30",
+          "title": "午餐 - 抹茶料理",
+          "location": {
+            "name": "中村藤吉本店",
+            "address": "宇治市宇治壱番十番地"
+          },
+          "description": "宇治最著名的抹茶老店，必尝抹茶甜品",
+          "cost": 200,
+          "notes": "人气很高，可能需要排队"
+        },
+        {
+          "time": "14:00-15:30",
+          "title": "宇治上神社与宇治神社",
+          "location": {
+            "name": "宇治上神社",
+            "address": "宇治市宇治山田59"
+          },
+          "description": "世界文化遗产，日本最古老的神社建筑",
+          "duration": "1.5小时",
+          "cost": 0
+        },
+        {
+          "time": "16:00-17:00",
+          "title": "返回京都，自由活动",
+          "description": "返回京都市区，可以在四条河原町一带购物"
+        },
+        {
+          "time": "18:00-20:00",
+          "title": "告别晚餐 - 寿司",
+          "location": {
+            "name": "寿司岩",
+            "address": "京都市中京区"
+          },
+          "description": "高级寿司店，为旅程画上完美句号",
+          "cost": 1500
+        }
+      ]
+    },
+    {
+      "date": "2024-04-05",
+      "day_number": 5,
+      "title": "返程",
+      "transportation": [
+        {
+          "type": "JR特急列车",
+          "departure": {
+            "name": "京都站"
+          },
+          "arrival": {
+            "name": "关西机场站"
+          },
+          "departure_time": "10:00",
+          "arrival_time": "11:30",
+          "cost": 280,
+          "notes": "使用JR Pass"
+        },
+        {
+          "type": "飞机",
+          "departure": {
+            "name": "大阪关西国际机场",
+            "address": "大阪府泉佐野市"
+          },
+          "arrival": {
+            "name": "北京首都国际机场",
+            "address": "北京市朝阳区"
+          },
+          "departure_time": "14:00",
+          "arrival_time": "16:30",
+          "number": "CA928",
+          "cost": 3500,
+          "booking_info": "国航官网预订，确认号：ABC124"
+        }
+      ],
+      "activities": [
+        {
+          "time": "08:00-09:30",
+          "title": "酒店退房，最后采购",
+          "description": "在京都站附近的伊势丹百货或Porta地下街购买伴手礼"
+        }
+      ],
+      "notes": "预留充足时间到达机场，国际航班建议提前3小时"
+    }
+  ],
+  "budget": [
+    {
+      "category": "交通",
+      "estimated": 8000,
+      "notes": "含往返机票、JR Pass、市内交通"
+    },
+    {
+      "category": "住宿",
+      "estimated": 4800,
+      "notes": "4晚酒店"
+    },
+    {
+      "category": "餐饮",
+      "estimated": 6000,
+      "notes": "含正餐、小吃"
+    },
+    {
+      "category": "门票",
+      "estimated": 2500,
+      "notes": "各景点门票"
+    },
+    {
+      "category": "购物",
+      "estimated": 3000,
+      "notes": "伴手礼、纪念品"
+    },
+    {
+      "category": "其他",
+      "estimated": 1700,
+      "notes": "预留应急资金"
+    }
+  ],
+  "packing_list": [
+    "护照及签证复印件",
+    "机票及酒店确认单",
+    "信用卡、现金（日元）",
+    "手机及充电器",
+    "相机及存储卡",
+    "舒适的步行鞋",
+    "轻便外套（早晚温差大）",
+    "雨伞或雨衣",
+    "常用药品",
+    "转换插头",
+    "旅行保险单",
+    "便携充电宝",
+    "防晒霜",
+    "墨镜",
+    "背包或小包",
+    "洗漱用品"
+  ],
+  "emergency_contacts": {
+    "中国驻大阪总领事馆": "+81-6-6445-9481",
+    "日本急救电话": "119",
+    "日本报警电话": "110",
+    "酒店前台": "+81-75-361-8600",
+    "保险公司24小时热线": "400-xxx-xxxx"
+  }
+}
